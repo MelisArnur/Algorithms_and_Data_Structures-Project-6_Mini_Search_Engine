@@ -1,0 +1,1 @@
+Python is a popular programming language for data structures and algorithms. It supports lists, dictionaries, and trees. Search engines use Trie for efficient keyword search. This document is for testing the mini search system.
